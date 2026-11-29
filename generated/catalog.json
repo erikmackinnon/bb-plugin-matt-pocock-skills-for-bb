@@ -1382,7 +1382,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/to-tickets",
-      "upstreamHash": "a505017c32c89cccbe340e1c934acbd2e8718e35c20019e6537dabf09969626c",
+      "upstreamHash": "b41a848d040c29998754dcb20edc3d9bdcbd67bac46f353106e9e87092d3a7c5",
       "userInvoked": true
     },
     {
@@ -2072,8 +2072,8 @@
   ],
   "upstream": {
     "author": "Matt Pocock",
-    "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-    "committedAt": "2026-11-27T17:07:41Z",
+    "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+    "committedAt": "2026-11-29T14:31:56Z",
     "license": "MIT",
     "ref": "main",
     "repo": "mattpocock/skills",
