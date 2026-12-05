@@ -207,9 +207,26 @@ export async function startBackend(bb: BbPluginApi, options: BackendOptions = {}
   }
 
   const resolved = (scope: Scope) => resolveSkills(catalog, global, projectFor(scope), seenSkills, catalogState);
+  const settings = bb.settings.define({
+    humanFacingThreadsOnly: {
+      type: "boolean", label: "Human-facing threads only", default: true,
+      description: "Deliver Matt Pocock skills and runtime instructions only to top-level threads and side chats. Turn off to also deliver them to spawned child threads (leads, workers, reviewers) and plugin-started threads such as automations.",
+    },
+  });
+  // configure() is synchronous, so the setting is cached and kept current through onChange.
+  let humanFacingThreadsOnly = (await settings.get()).humanFacingThreadsOnly;
+  settings.onChange(next => {
+    if (lifecycle.signal.aborted) return;
+    humanFacingThreadsOnly = next.humanFacingThreadsOnly;
+    publish();
+  });
   bb.agents.configure(ctx => {
     try {
       const scope = z.object({ projectId: z.string(), providerId: z.string() }).parse({ projectId: ctx.project?.id, providerId: ctx.provider?.id });
+      // Same rule as bb's genui plugin: a top-level thread or a side chat is the one a human types into.
+      const originPluginId = ctx.origin?.pluginId ?? null;
+      const isHumanFacing = (ctx.thread?.parentThreadId ?? null) === null && (originPluginId === null || originPluginId === "side-chat");
+      if (humanFacingThreadsOnly && !isHumanFacing) return { tools: [], skills: [] };
       const entry = lifecycle.signal.aborted ? undefined : deliver(scope);
       const names = entry?.resolved.flatMap(row => row.active && row.bbName ? [row.bbName] : []) ?? [];
       const instructions = entry ? projectInstructions(entry) : null;

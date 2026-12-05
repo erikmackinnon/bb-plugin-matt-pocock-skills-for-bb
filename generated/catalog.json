@@ -155,7 +155,7 @@
             {
               "line": 38,
               "path": "skills/engineering/ask-matt/SKILL.md",
-              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
+              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket and its spec. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
             },
             {
               "line": 71,
@@ -227,7 +227,7 @@
             {
               "line": 26,
               "path": "skills/engineering/ask-matt/SKILL.md",
-              "text": "     - **`/implement`** per ticket, **`/clear`ing context between each one**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`, worked blockers-first by hand; on a real tracker the edges become native blocking links, so any ticket whose blockers are done can be grabbed. Each ticket is self-contained, so the last one's context is disposable."
+              "text": "     - **`/implement`** per ticket, **`/clear`ing context between each one**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`, worked blockers-first by hand; on a real tracker the edges become native blocking links, so any ticket whose blockers are done can be grabbed. Each run needs only its ticket and the spec, so the last one's context is disposable."
             },
             {
               "line": 28,
@@ -242,7 +242,7 @@
             {
               "line": 38,
               "path": "skills/engineering/ask-matt/SKILL.md",
-              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
+              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket and its spec. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
             },
             {
               "line": 46,
@@ -353,7 +353,7 @@
             {
               "line": 38,
               "path": "skills/engineering/ask-matt/SKILL.md",
-              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
+              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket and its spec. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
             },
             {
               "line": 50,
@@ -444,7 +444,7 @@
             {
               "line": 38,
               "path": "skills/engineering/ask-matt/SKILL.md",
-              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
+              "text": "Keep steps 1–3 in **one unbroken context window** (don't compact or clear until after `/to-tickets`) so the grilling, spec, and tickets all build on the same thinking. Each `/implement` then starts fresh, working from the ticket and its spec. Run `/retro` in the session it's looking back on, before you clear; after clearing, point it at that session's log instead."
             },
             {
               "line": 40,
@@ -546,7 +546,7 @@
       "prereqs": [],
       "requiredBy": [],
       "sourcePath": "skills/engineering/ask-matt",
-      "upstreamHash": "d33672eabf309767df980f1f4fe708c396d70ecf12d1a6cde2c49fa0eef4a617",
+      "upstreamHash": "1dc2e9492042a04e069ee422c0d8355824cc6f9a6c2eb8f19f8b85c04e4f8c27",
       "userInvoked": true
     },
     {
@@ -608,7 +608,7 @@
         "implement-spec"
       ],
       "sourcePath": "skills/engineering/code-review",
-      "upstreamHash": "97ff85cf1e6bca727fa8999c170a6c76695050becf0fb830e6a67279bba404a8",
+      "upstreamHash": "73358b0a6099b73c75f84f51fee0b3aec00bd508c939d6e69c78704c87480c4f",
       "userInvoked": false
     },
     {
@@ -702,7 +702,7 @@
         "wayfinder"
       ],
       "sourcePath": "skills/engineering/domain-modeling",
-      "upstreamHash": "bff15e6fc04d7e6d04e8c41424cda603e003a8f71254e381334434f1562f8f5d",
+      "upstreamHash": "1f3b44d716f8be1365059ebef2c3a007d88e399715007637127db22a5d1dc2af",
       "userInvoked": false
     },
     {
@@ -771,9 +771,9 @@
           "canonicalId": "code-review",
           "evidence": [
             {
-              "line": 15,
+              "line": 17,
               "path": "skills/engineering/implement/SKILL.md",
-              "text": "Once done, call the Skill tool with \"code-review\" to review the work."
+              "text": "Then call the Skill tool with \"code-review\" to review the work. Commit any fixes on top."
             }
           ],
           "kind": "hard"
@@ -822,7 +822,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/implement",
-      "upstreamHash": "ce053a1228531e6ca282b8aa0992f2f62eec6b8fc924c9392dd4353c50c5ca94",
+      "upstreamHash": "ae12bf03f5c259c4d6dea2085d15b47f75449b4ec43d8f01e94d9fbab2ef8348",
       "userInvoked": true
     },
     {
@@ -908,7 +908,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/implement-spec",
-      "upstreamHash": "b31a8eb1538172b8a285eee64b27549aaf0e612e8fc6ecd25e362bd96cd25542",
+      "upstreamHash": "fb26e02e894d5dca7230ffbc8636efe6671ce4ffca8c4389bd77b3e4969af853",
       "userInvoked": true
     },
     {
@@ -943,9 +943,9 @@
           "canonicalId": "domain-modeling",
           "evidence": [
             {
-              "line": 66,
+              "line": 64,
               "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
-              "text": "Side effects happen inline as decisions crystallize; call the Skill tool with \"domain-modeling\" to keep the domain model current as you go:"
+              "text": "Once the user picks a candidate, call the Skill tool twice, for \"grilling\" and \"domain-modeling\". Walk the decision tree with them: constraints, dependencies, the shape of the deepened module, what sits behind the seam, what tests survive."
             }
           ],
           "kind": "conditional-hard"
@@ -956,7 +956,7 @@
             {
               "line": 64,
               "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
-              "text": "Once the user picks a candidate, call the Skill tool with \"grilling\" to walk the decision tree with them: constraints, dependencies, the shape of the deepened module, what sits behind the seam, what tests survive."
+              "text": "Once the user picks a candidate, call the Skill tool twice, for \"grilling\" and \"domain-modeling\". Walk the decision tree with them: constraints, dependencies, the shape of the deepened module, what sits behind the seam, what tests survive."
             }
           ],
           "kind": "conditional-hard"
@@ -984,7 +984,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/improve-codebase-architecture",
-      "upstreamHash": "a34f2fd93add03825cebff245309365fed0b88825999f3046d989d63b49ea945",
+      "upstreamHash": "7b5ec0343cb5207128084ac2365df44966010d75a0f99d3eecb9298357b0ab43",
       "userInvoked": true
     },
     {
@@ -1034,7 +1034,7 @@
         "wayfinder"
       ],
       "sourcePath": "skills/engineering/prototype",
-      "upstreamHash": "d9669ed1b8c9ff1540efb2dffdf24876b9355107c34d1cb511b645e52b4cf8c5",
+      "upstreamHash": "c407a98905d097e104840081e918c17782ea2ced705a6e7db6bea7bd31bcf346",
       "userInvoked": false
     },
     {
@@ -1084,7 +1084,7 @@
             {
               "line": 11,
               "path": "skills/engineering/retro/SKILL.md",
-              "text": "1. Call the Skill tool with `writing-for-agents` for the writing style guide."
+              "text": "1. Call the Skill tool with `writing-for-agents` for the style guide to steering files."
             },
             {
               "line": 44,
@@ -1107,7 +1107,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/retro",
-      "upstreamHash": "5f10c30c0f31c8d0a9fabc46da164a459321f0caef7d91f81d7e85d2760c5280",
+      "upstreamHash": "d3a756499ca442899492f26fd935cbd40d546b1be04ff00e2cba1ce970520fa6",
       "userInvoked": true
     },
     {
@@ -1231,7 +1231,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/setup-matt-pocock-skills",
-      "upstreamHash": "6f5e1f3a1d3b269322d2b91dc1688fc3030a901b5e430b40cb2f500f5f6a28c8",
+      "upstreamHash": "6fc7a02875d74463a1371e113af5af27871cd9a84a40462c5d618abd4e94fd29",
       "userInvoked": true
     },
     {
@@ -1521,7 +1521,7 @@
             {
               "line": 78,
               "path": "skills/engineering/wayfinder/SKILL.md",
-              "text": "- **Prototype** (HITL): Raise the fidelity of the discussion by making a cheap, rough, concrete artifact to react to (an outline, a rough take, a stub, or UI/logic code) by calling the Skill tool with \"prototype\". Links the prototype as an asset. Use when \"how should it look\" or \"how should it behave\" is the key question."
+              "text": "- **Prototype** (HITL): Call the Skill tool with \"prototype\". Links the prototype as an asset. Use when \"how should it look\" or \"how should it behave\" is the key question."
             }
           ],
           "kind": "conditional-hard"
@@ -1597,7 +1597,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/wayfinder",
-      "upstreamHash": "685794a02eefc5b67d7e79449bf907d7e9f0b820e0258f61ba9bf5d1cc6f12ae",
+      "upstreamHash": "e1dd79f05eec8da5b6ea5ad7c8046494f207df0c119ae4e28f42be5d908fa575",
       "userInvoked": true
     },
     {
@@ -1639,7 +1639,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/engineering/wizard",
-      "upstreamHash": "967a3fd5cf27da39e98e29c3fb80b8413807d5d74aeb43b783bcee5ee95b6494",
+      "upstreamHash": "3c257eebc53466838d6d7f7467b686c31345a6fe106f5a8a6965e77dfcc51299",
       "userInvoked": false
     },
     {
@@ -1707,6 +1707,27 @@
       "sourcePath": "skills/in-progress/loop-me",
       "upstreamHash": "a3f715ad616136fa7565f3a644297736382ae4b8e90eb978bafae3eb568a649c",
       "userInvoked": true
+    },
+    {
+      "aliasName": "matt-pocock-perfect-docs",
+      "bucket": "in-progress",
+      "canonicalId": "perfect-docs",
+      "compatRules": {
+        "alias": [
+          "alias-name-perfect-docs"
+        ],
+        "canonical": []
+      },
+      "defaultEnabled": false,
+      "dependsOn": [],
+      "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+      "displayName": "perfect-docs",
+      "hasScripts": false,
+      "prereqs": [],
+      "requiredBy": [],
+      "sourcePath": "skills/in-progress/perfect-docs",
+      "upstreamHash": "32012e7a376ce014aab492fdf3b5d830f0b588a9098f88c6b11f0de690f71640",
+      "userInvoked": false
     },
     {
       "aliasName": "matt-pocock-setup-ts-deep-modules",
@@ -1935,7 +1956,7 @@
         "wayfinder"
       ],
       "sourcePath": "skills/productivity/grilling",
-      "upstreamHash": "85cfc04678b242bfa6c47288b222dce93453a8fe5325fe302815dc71609c74d4",
+      "upstreamHash": "38f35eae6e7b3bb634980674ca51e9c8339370ee54cef78569573c5f29dced0a",
       "userInvoked": false
     },
     {
@@ -1949,19 +1970,7 @@
         "canonical": []
       },
       "defaultEnabled": true,
-      "dependsOn": [
-        {
-          "evidence": [
-            {
-              "line": 10,
-              "path": "skills/productivity/handoff/SKILL.md",
-              "text": "Include a \"suggested skills\" section in the document, naming which skills the next agent should call the Skill tool for."
-            }
-          ],
-          "kind": "dynamic",
-          "source": "receiving-agent-advice"
-        }
-      ],
+      "dependsOn": [],
       "description": "Compact the current conversation into a handoff document for another agent to pick up.",
       "displayName": "handoff",
       "hasScripts": false,
@@ -1974,7 +1983,7 @@
       ],
       "requiredBy": [],
       "sourcePath": "skills/productivity/handoff",
-      "upstreamHash": "2ae8d6adb1b27cebe589cdbc917fad76d9fdaa91a9d2388a4573b8551a7026fc",
+      "upstreamHash": "56e870d59af5184e1e2069db04a9569236f0d56fff80885f9cebb52164bb4c23",
       "userInvoked": true
     },
     {
@@ -2072,8 +2081,8 @@
   ],
   "upstream": {
     "author": "Matt Pocock",
-    "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
-    "committedAt": "2026-11-29T14:31:56Z",
+    "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+    "committedAt": "2026-12-05T12:04:54Z",
     "license": "MIT",
     "ref": "main",
     "repo": "mattpocock/skills",
