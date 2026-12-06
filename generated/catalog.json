@@ -2081,8 +2081,8 @@
   ],
   "upstream": {
     "author": "Matt Pocock",
-    "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
-    "committedAt": "2026-12-05T12:04:54Z",
+    "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+    "committedAt": "2026-12-06T13:30:00Z",
     "license": "MIT",
     "ref": "main",
     "repo": "mattpocock/skills",
